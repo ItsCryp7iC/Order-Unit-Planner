@@ -24,7 +24,7 @@ Built with Python and CustomTkinter, this tool is designed for sales professiona
 
 Here is a look at the main interface of the Order Unit Planner.
 
-`![Main Interface](https://github.com/ItsCryp7iC/Order-Unit-Planner/blob/main/app-screenshot.png?raw=true)`
+<img width="800" height="882" alt="app-screenshot" src="https://github.com/user-attachments/assets/ed107011-604a-4db7-9c8e-e52fcd9417da" />
 
 ## 🚀 Installation & Usage
 
